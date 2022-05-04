@@ -38,7 +38,8 @@ conda activate spumoni_exps
 ```sh
 rule all:
     input:
-        expand("analysis_exp1/{type}_{output}_doc_analysis.csv", type=['illumina', 'ont'], output=['ms', 'pml'])
+        expand("analysis_exp1/{type}_{output}_doc_analysis.csv", type=['illumina', 'ont'], 
+               output=['ms', 'pml'])
 ```
 
 ### Experiment 2: Reduction in index size when digesting with minimizers <a name="exp2"></a>
