@@ -5,6 +5,7 @@ Welcome to the SPUMONI-experiments wiki! This just contains some explanation reg
 - [Experiments](#experiments)
     - [Experiment 1](#exp1)
     - [Experiment 2](#exp2)
+    - [Experiment 3](#exp3)
 - [Helper Scripts](#helperscripts)
 
 ## Installation: <a name="installation"></a>
@@ -59,6 +60,26 @@ rule all:
     input:
         "total_results/exp2_full_index_stats.csv",
         "total_results/exp2_index_stats.csv"
+```
+
+### Experiment 3: Binary read classification across minimizer schemes and KS-statistic analysis <a name="exp3"></a>
+
+- **Goal:** 
+    - Show why we choose promoted minimizers over DNA minimizers
+    - Show why we choose a specific minimizer scheme
+
+- **Setup:**
+    - I downloaded 25 E. coli genomes using the `src/download_genomes.py` script, those will be indexed.
+    - I also copy and pasted a human genome into the `data/dataset_null` folder, reads will be simulated from it.
+
+- **Run:**
+    - For running experiment 3, you can set the following target as all, and then run `snakemake --cores 1`.
+
+```sh
+rule all:
+    input:
+        "exp3_analysis/exp3_total_results.csv",
+        "exp3_analysis/exp3_full_index_results.csv",
 ```
 
 ## Helper Scripts: <a name="helperscripts"></a>
