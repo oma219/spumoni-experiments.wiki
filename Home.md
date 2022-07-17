@@ -190,3 +190,6 @@ rule all:
 
 #### `process_spumoni_report.py`:
 - This script is used in experiment 5, and it will look at SPUMONI's output report file and determine which reads will be ejected, and which reads we should continue to look at more batches of data for.
+
+#### `remove_bad_reads.py`:
+- This script is used in experiment 7, and it will essentially just remove an reads from a FASTA file that have non-ACTG characters in them.
